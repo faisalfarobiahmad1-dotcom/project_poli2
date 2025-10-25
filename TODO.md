@@ -1,0 +1,4 @@
+- [x] Convert PoliPage to StatefulWidget and manage daftarPoli in state
+- [x] Update add button in PoliPage to await result from PoliForm and add to list
+- [x] Modify PoliForm save button to return the new poli name via Navigator.pop
+- [x] Fix duplicate class definition in poli_item.dart
